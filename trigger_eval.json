@@ -1,0 +1,118 @@
+[
+  {
+    "query": "I need to refactor the entire authentication system across 30 files. Can you help me do this without losing my mind?",
+    "should_trigger": true
+  },
+  {
+    "query": "Please use subagents to port our React app to Next.js.",
+    "should_trigger": true
+  },
+  {
+    "query": "Orchestrate this: explore the codebase, then build a new billing module, then write tests for it.",
+    "should_trigger": true
+  },
+  {
+    "query": "Generate 10 variations of a hero section for my landing page and let me pick.",
+    "should_trigger": true
+  },
+  {
+    "query": "Spawn parallel agents to write unit tests for each module in src/services/.",
+    "should_trigger": true
+  },
+  {
+    "query": "I keep running out of context trying to do this migration in one shot. How should I approach it?",
+    "should_trigger": true
+  },
+  {
+    "query": "Rebuild the admin dashboard from scratch using the new design system.",
+    "should_trigger": true
+  },
+  {
+    "query": "Can you coordinate multiple agents to work on this task in parallel?",
+    "should_trigger": true
+  },
+  {
+    "query": "I want one agent to write the code and another agent to review and test it before we merge.",
+    "should_trigger": true
+  },
+  {
+    "query": "Migrate our Django backend to FastAPI across the whole project.",
+    "should_trigger": true
+  },
+  {
+    "query": "I need to do a long research task: look up 5 papers on distributed training, compare them, then implement the best approach.",
+    "should_trigger": true
+  },
+  {
+    "query": "Break this project into phases and have different agents handle each phase.",
+    "should_trigger": true
+  },
+  {
+    "query": "Delegate the frontend work to one agent and the backend to another — they shouldn't step on each other.",
+    "should_trigger": true
+  },
+  {
+    "query": "Run a swarm to generate 20 different mascot designs for my app.",
+    "should_trigger": true
+  },
+  {
+    "query": "I tried getting Claude to build this feature in one go three times and it keeps producing broken code. What do I do?",
+    "should_trigger": true
+  },
+  {
+    "query": "Build me a kitchen brigade workflow for debugging this production issue.",
+    "should_trigger": true
+  },
+  {
+    "query": "Set up a build/verify loop where one sub-agent writes code and verifiers check it.",
+    "should_trigger": true
+  },
+  {
+    "query": "Fix the typo in README.md line 42.",
+    "should_trigger": false
+  },
+  {
+    "query": "What's the difference between a Promise and an Observable in RxJS?",
+    "should_trigger": false
+  },
+  {
+    "query": "Rename the variable `usr` to `user` in auth.ts.",
+    "should_trigger": false
+  },
+  {
+    "query": "Write me a quick bash one-liner to count lines in all .py files.",
+    "should_trigger": false
+  },
+  {
+    "query": "Explain how JWT refresh tokens work.",
+    "should_trigger": false
+  },
+  {
+    "query": "Fix this bug: my `calculateTotal` function returns NaN when the cart is empty.",
+    "should_trigger": false
+  },
+  {
+    "query": "What does this regex do? /^(?=.*[A-Z])(?=.*\\d).{8,}$/",
+    "should_trigger": false
+  },
+  {
+    "query": "Hi, how are you today?",
+    "should_trigger": false
+  },
+  {
+    "query": "Add a console.log to line 17 of index.js.",
+    "should_trigger": false
+  },
+  {
+    "query": "Summarize this article about CRDTs in 3 bullet points.",
+    "should_trigger": false
+  },
+  {
+    "query": "Write a 20-line Python script to parse this CSV and print column means.",
+    "should_trigger": false
+  },
+  {
+    "query": "Help me come up with a good name for my SaaS product.",
+    "should_trigger": false
+  }
+]
